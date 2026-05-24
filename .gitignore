@@ -1,0 +1,5 @@
+#Ignore system files
+.env
+.venv
+__pycache__
+.venv\Lib\site-packages
